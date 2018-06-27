@@ -1,6 +1,6 @@
 Welcome to the torchseg wiki!
 
-# pspnet
+# [pspnet](https://github.com/ISCAS007/torchseg/wiki/PSPNet)
 
 # pspnet + edge
 
